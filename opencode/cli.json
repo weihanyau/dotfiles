@@ -1,0 +1,23 @@
+{
+  "$schema": "https://opencode.ai/v2/cli.json",
+  "prompt": {
+    "paste": "compact"
+  },
+  "session": {
+    "permissions": "autoaccept"
+  },
+  "keybinds": {
+    "dialog.select.prev": "up,ctrl+p,ctrl+k",
+    "dialog.select.next": "down,ctrl+n,ctrl+j,linefeed",
+    "prompt.autocomplete.prev": "up,ctrl+p,ctrl+k",
+    "prompt.autocomplete.next": "down,ctrl+n,ctrl+j,linefeed",
+    "session.tab.previous": "ctrl+shift+tab,alt+up,alt+9",
+    "session.tab.next": "ctrl+tab,alt+down,alt+0",
+    "session.tab.close": "<leader>w,alt+w",
+    "session.new": "<leader>n,alt+n",
+    "input.newline": "shift+return,ctrl+return,alt+return",
+    "input.delete.to.line.end": "none",
+    "agent.cycle": "tab",
+    "agent.cycle.reverse": "shift+tab"
+  }
+}
