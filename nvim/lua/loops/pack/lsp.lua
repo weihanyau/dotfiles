@@ -24,6 +24,7 @@ vim.lsp.enable({
 	"vtsls",
 	"clangd",
 	"asm_lsp",
+	"basedpyright",
 })
 
 -- Completion
